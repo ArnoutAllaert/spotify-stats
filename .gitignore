@@ -1,0 +1,53 @@
+# Local project notes and coding assistant instructions
+/AGENTS.md
+/SPOTIFY_STATS_FEATURES.md
+/PROJECT_CONTEXT.md
+/START_HERE.md
+
+# Private Spotify exports, including extracted archives
+data/
+my_spotify_data*/
+Spotify Account Data/
+Spotify Extended Streaming History/
+Streaming_History_*.json
+StreamingHistory*.json
+YourLibrary.json
+Playlist[0-9]*.json
+*.zip
+*.xlsx
+
+# Local SQLite databases, journals, WAL and shared memory
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Credentials and tokens
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.cache*
+*token*.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# IDE/OS
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+Desktop.ini
