@@ -4,6 +4,12 @@
 /PROJECT_CONTEXT.md
 /START_HERE.md
 
+# Local Impeccable product brief and settings
+/PRODUCT.md
+/.impeccable/config.json
+/.impeccable/config.local.json
+/.impeccable/live/config.json
+
 # Private Spotify exports, including extracted archives
 data/
 my_spotify_data*/
